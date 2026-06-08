@@ -1,0 +1,12 @@
+{
+  "id": "kavyachetwani/pb-feat-train",
+  "title": "pb-feat-train",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "kernel_sources": ["kavyachetwani/pb-norm-train", "kavyachetwani/pb-block-train"]
+}
