@@ -1,0 +1,12 @@
+{
+  "id": "kavyachetwani/pb-predict",
+  "title": "pb-predict",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "kernel_sources": ["kavyachetwani/pb-norm-test", "kavyachetwani/pb-feat-test", "kavyachetwani/pb-model"]
+}
