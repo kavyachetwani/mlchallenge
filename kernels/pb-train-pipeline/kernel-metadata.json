@@ -1,0 +1,12 @@
+{
+  "id": "kavyachetwani/pb-train-pipeline",
+  "title": "pb-train-pipeline",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "kernel_sources": []
+}
