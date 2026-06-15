@@ -1,0 +1,18 @@
+{
+  "id": "kavyachetwani/ce-probe",
+  "title": "ce-probe",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": false,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "competition_sources": [],
+  "kernel_sources": [
+    "jvmusic/ber-block-train",
+    "jvmusic/ber-block-test",
+    "jvmusic/ber-dense",
+    "kavyachetwani/er-src"
+  ]
+}
