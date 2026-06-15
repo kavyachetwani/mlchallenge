@@ -1,0 +1,13 @@
+{
+  "id": "kavyachetwani/kb-submit",
+  "title": "kb-submit",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "competition_sources": [],
+  "kernel_sources": ["kavyachetwani/kb-predict"]
+}
