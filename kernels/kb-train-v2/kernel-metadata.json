@@ -1,0 +1,17 @@
+{
+  "id": "kavyachetwani/kb-train-v2",
+  "title": "kb-train-v2",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "competition_sources": [],
+  "kernel_sources": [
+    "jvmusic/ber-block-train",
+    "jvmusic/ber-block-test",
+    "jvmusic/ber-dense"
+  ]
+}
