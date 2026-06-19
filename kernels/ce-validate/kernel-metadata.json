@@ -1,0 +1,15 @@
+{
+  "id": "kavyachetwani/ce-validate",
+  "title": "ce-validate",
+  "code_file": "script.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_internet": false,
+  "enable_gpu": false,
+  "dataset_sources": ["jvmusic/ml-challenge"],
+  "competition_sources": [],
+  "kernel_sources": [
+    "kavyachetwani/ce-sub"
+  ]
+}
