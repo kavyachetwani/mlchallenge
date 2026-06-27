@@ -1,0 +1,5 @@
+{"id": "kavyachetwani/s3-probe", "title": "s3-probe", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-probes"], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-dec-test", "jvmusic/ber-big-test", "kavyachetwani/ce-train",
+                    "kavyachetwani/ce-infer", "kavyachetwani/kb-train-v2"]}
