@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/edit-ce-sub", "title": "edit-ce-sub", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-probes"], "competition_sources": [],
+ "kernel_sources": ["kavyachetwani/edit-ce-blend", "jvmusic/ber-ce-base2", "kavyachetwani/edit-dec-test", "jvmusic/ber-dec-test"]}
