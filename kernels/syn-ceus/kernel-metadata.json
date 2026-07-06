@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/syn-ceus", "title": "syn-ceus", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-ce-data", "jvmusic/ber-ce-data2"], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-block-train", "jvmusic/ber-dense2"]}
