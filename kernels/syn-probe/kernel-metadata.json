@@ -1,0 +1,6 @@
+{"id": "kavyachetwani/syn-probe", "title": "syn-probe", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-ce-data", "jvmusic/ber-ce-data2"], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-block-train", "jvmusic/ber-block-test", "jvmusic/ber-dense", "jvmusic/ber-dense2",
+                    "jvmusic/ber-dec-train", "jvmusic/ber-dec-test", "jvmusic/ber-ce-base2", "jvmusic/ber-ce-fr-train",
+                    "jvmusic/ber-dec-test3", "jvmusic/ber-cescore-dec"]}
