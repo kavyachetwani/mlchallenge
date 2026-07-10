@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/syn-cont", "title": "syn-cont", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-ce-data", "jvmusic/ber-ce-data2"], "competition_sources": [],
+ "kernel_sources": ["kavyachetwani/syn-ceus", "kavyachetwani/syn-gen", "kavyachetwani/syn-usonly"]}
