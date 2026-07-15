@@ -1,0 +1,19 @@
+{
+ "id": "kavyachetwani/syn-eval",
+ "title": "syn-eval",
+ "code_file": "script.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "jvmusic/ml-challenge"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "kavyachetwani/syn-usonly",
+  "kavyachetwani/syn-ceus",
+  "kavyachetwani/syn-cont"
+ ]
+}
