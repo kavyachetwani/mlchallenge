@@ -2,3 +2,7 @@ runs/
 __pycache__/
 *.pyc
 .DS_Store
+
+# large synthetic outputs stay on Kaggle
+deliverables/**/*.tsv
+deliverables/**/*.parquet

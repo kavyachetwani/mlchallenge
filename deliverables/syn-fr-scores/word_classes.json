@@ -1,0 +1,218 @@
+{
+ "france": {
+  "class": "ambiguous",
+  "mined": [
+   12355,
+   1865,
+   10490
+  ]
+ },
+ "club": {
+  "class": "ambiguous",
+  "mined": [
+   2584,
+   863,
+   1721
+  ]
+ },
+ "ecole": {
+  "class": "ambiguous",
+  "mined": [
+   1215,
+   402,
+   813
+  ]
+ },
+ "comite": {
+  "class": "ambiguous",
+  "mined": [
+   1203,
+   417,
+   786
+  ]
+ },
+ "amicale": {
+  "class": "ambiguous",
+  "mined": [
+   960,
+   355,
+   605
+  ]
+ },
+ "amis": {
+  "class": "ambiguous",
+  "mined": [
+   952,
+   338,
+   614
+  ]
+ },
+ "parents": {
+  "class": "ambiguous",
+  "mined": [
+   622,
+   207,
+   415
+  ]
+ },
+ "union": {
+  "class": "ambiguous",
+  "mined": [
+   736,
+   228,
+   508
+  ]
+ },
+ "primaire": {
+  "class": "ambiguous",
+  "mined": [
+   535,
+   176,
+   359
+  ]
+ },
+ "loisirs": {
+  "class": "ambiguous",
+  "mined": [
+   639,
+   179,
+   460
+  ]
+ },
+ "sportive": {
+  "class": "ambiguous",
+  "mined": [
+   868,
+   300,
+   568
+  ]
+ },
+ "fetes": {
+  "class": "ambiguous",
+  "mined": [
+   538,
+   194,
+   344
+  ]
+ },
+ "college": {
+  "class": "ambiguous",
+  "mined": [
+   636,
+   209,
+   427
+  ]
+ },
+ "lycee": {
+  "class": "ambiguous",
+  "mined": [
+   416,
+   140,
+   276
+  ]
+ },
+ "maison": {
+  "class": "ambiguous",
+  "mined": [
+   521,
+   137,
+   384
+  ]
+ },
+ "distribution": {
+  "class": "decoy",
+  "mined": [
+   9349,
+   122,
+   9227
+  ]
+ },
+ "centre": {
+  "class": "decoy",
+  "mined": [
+   757,
+   207,
+   550
+  ]
+ },
+ "service": {
+  "class": "decoy",
+  "mined": [
+   310,
+   86,
+   224
+  ]
+ },
+ "federation": {
+  "class": "decoy",
+  "mined": [
+   412,
+   119,
+   293
+  ]
+ },
+ "compagnie": {
+  "class": "decoy",
+  "mined": [
+   564,
+   172,
+   392
+  ]
+ },
+ "fils": {
+  "class": "ambiguous",
+  "mined": [
+   4915,
+   3596,
+   1319
+  ]
+ },
+ "cie": {
+  "class": "ambiguous",
+  "mined": [
+   2373,
+   1644,
+   729
+  ]
+ },
+ "services": {
+  "class": "ambiguous",
+  "mined": [
+   2679,
+   1822,
+   857
+  ]
+ },
+ "groupe": {
+  "class": "ambiguous",
+  "mined": [
+   11932,
+   1995,
+   9937
+  ]
+ },
+ "developpement": {
+  "class": "ambiguous",
+  "mined": [
+   11056,
+   1729,
+   9327
+  ]
+ },
+ "associes": {
+  "class": "ambiguous",
+  "mined": [
+   2395,
+   1718,
+   677
+  ]
+ },
+ "frs": {
+  "class": "ambiguous",
+  "mined": [
+   8,
+   0,
+   8
+  ]
+ }
+}

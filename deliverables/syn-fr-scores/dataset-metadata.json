@@ -1,0 +1,9 @@
+{
+  "title": "syn-fr-scores",
+  "id": "kavyachetwani/syn-fr-scores",
+  "subtitle": "France CE scores from the synthetic-pair cross-encoder + probe files",
+  "description": "ce_fr_syn_test.parquet: (s1, m, ce_prob) for every France test pair in ber-dec-test3's France band p in [0.003, 0.9995), P_HN_A's 21,270 added suffix pairs and the 9,013 base-file France pairs with a changed house number. Model: jvmusic/ber-ce-base2 continued on real US/India pairs + synthetic pairs (kavyachetwani/syn-cont-fr). synthetic_fr.parquet: labelled synthetic pairs (s1, a, b, y, op, gen) for the Qwen LoRA. SYN_FR_A/B.tsv: probe files on top of P_HN_A (NOT submitted). Reports: safety.json, sanity.json, diff_report.json.",
+  "isPrivate": true,
+  "licenses": [{"name": "CC0-1.0"}],
+  "collaborators": [{"username": "jvmusic", "role": "reader"}]
+}

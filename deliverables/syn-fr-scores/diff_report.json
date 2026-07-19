@@ -1,0 +1,38 @@
+{
+ "SYN_FR_A": {
+  "thr": 0.93,
+  "w": 0.6,
+  "validator": "PASS",
+  "validator_tail": "t checking that matched/candidate IDs exist in the test set. Every other rule is still checked. Re-run with --check-ids to enable it (needs test_source2/3.tsv; uses more memory). A nonexistent ID only lowers your score, never rejects your submission.\nPASS \u2014 no blocking issues found. Safe to submit.\n",
+  "us_india_rows_byte_identical": true,
+  "France_S1_changed": 14473,
+  "France_S1_changed_pct": 5.578,
+  "pairs_added": 6096,
+  "pairs_removed": 9736,
+  "rule_dropped": 6444,
+  "rule_added": 20543,
+  "France_matches_per_S1": 3.1375,
+  "P_HN_A_matches_per_S1": 3.1515,
+  "France_empty": 0.06644,
+  "P_HN_A_empty": 0.06451,
+  "total_rows": 1629247
+ },
+ "SYN_FR_B": {
+  "thr": 0.91,
+  "w": 0.6,
+  "validator": "PASS",
+  "validator_tail": "t checking that matched/candidate IDs exist in the test set. Every other rule is still checked. Re-run with --check-ids to enable it (needs test_source2/3.tsv; uses more memory). A nonexistent ID only lowers your score, never rejects your submission.\nPASS \u2014 no blocking issues found. Safe to submit.\n",
+  "us_india_rows_byte_identical": true,
+  "France_S1_changed": 15696,
+  "France_S1_changed_pct": 6.05,
+  "pairs_added": 8513,
+  "pairs_removed": 8604,
+  "rule_dropped": 6444,
+  "rule_added": 20212,
+  "France_matches_per_S1": 3.1512,
+  "P_HN_A_matches_per_S1": 3.1515,
+  "France_empty": 0.06575,
+  "P_HN_A_empty": 0.06451,
+  "total_rows": 1629427
+ }
+}
