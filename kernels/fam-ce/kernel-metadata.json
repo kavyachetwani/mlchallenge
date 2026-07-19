@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/fam-ce", "title": "fam-ce", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": [], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-ce-base2", "kavyachetwani/fam-pre"]}
