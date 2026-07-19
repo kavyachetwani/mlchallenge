@@ -1,0 +1,5 @@
+{"id": "kavyachetwani/syn-gen-fr", "title": "syn-gen-fr", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-probes"], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-block-train", "jvmusic/ber-block-test", "jvmusic/ber-dense2", "jvmusic/ber-dec-test3",
+                    "jvmusic/ber-ce-base2", "kavyachetwani/syn-noise", "kavyachetwani/sh-hn"]}
