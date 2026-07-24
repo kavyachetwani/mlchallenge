@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/rt-miss2-te", "title": "rt-miss2-te", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge"], "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-block-train", "jvmusic/ber-block-test", "jvmusic/ber-dense2", "jvmusic/ber-dec-train"]}
