@@ -1,0 +1,29 @@
+{
+ "id": "kavyachetwani/rt-score2",
+ "title": "rt-score2",
+ "code_file": "script.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "jvmusic/ml-challenge",
+  "jvmusic/ber-ce-data",
+  "jvmusic/ber-ce-data2",
+  "jvmusic/ber-france-v2"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "jvmusic/ber-dec-train",
+  "jvmusic/ber-ce-base2",
+  "jvmusic/ber-block-train",
+  "jvmusic/ber-block-test",
+  "kavyachetwani/rt-miss",
+  "kavyachetwani/rt-miss2-tr",
+  "kavyachetwani/rt-miss2-te",
+  "kavyachetwani/rt-score",
+  "kavyachetwani/rt-build"
+ ],
+ "machine_shape": "NvidiaTeslaT4"
+}
