@@ -1,0 +1,5 @@
+{"id": "kavyachetwani/fr-rule-k", "title": "fr-rule-k", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-ce-data", "jvmusic/ber-ce-data2", "jvmusic/ber-france-v2"],
+ "competition_sources": [],
+ "kernel_sources": ["jvmusic/ber-dec-train", "jvmusic/ber-dec-test3", "jvmusic/ber-ce-base2", "jvmusic/ber-ce-fr-train"]}

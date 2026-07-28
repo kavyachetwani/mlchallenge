@@ -1,0 +1,4 @@
+{"id": "kavyachetwani/fr-census", "title": "fr-census", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge", "jvmusic/ber-france-v2"],
+ "competition_sources": [], "kernel_sources": []}
