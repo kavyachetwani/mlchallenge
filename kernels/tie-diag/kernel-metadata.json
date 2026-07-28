@@ -1,0 +1,3 @@
+{"id": "kavyachetwani/tie-diag", "title": "tie-diag", "code_file": "script.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_internet": true,
+ "dataset_sources": ["jvmusic/ml-challenge"], "competition_sources": [], "kernel_sources": ["jvmusic/ber-block-train"]}
